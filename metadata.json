@@ -1,0 +1,5 @@
+{
+  "name": "PromptDiff",
+  "description": "A Git-like version control system for LLM prompts, featuring side-by-side diffs, version history, and integrated prompt testing.",
+  "requestFramePermissions": []
+}
